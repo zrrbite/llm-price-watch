@@ -1,7 +1,22 @@
 {
   "schema": 1,
-  "count": 293,
+  "count": 294,
   "entries": [
+    {
+      "id": "f0319f010a10dbc2",
+      "date": "2026-12-01",
+      "source": "anthropic",
+      "class": "detail_changed",
+      "key": "Claude Sonnet 4.5",
+      "summary": "Claude Sonnet 4.5: status — → retired, except on Amazon Bedrock (bedrock-runtime)",
+      "fields": [
+        {
+          "field": "status",
+          "old": null,
+          "new": "retired, except on Amazon Bedrock (bedrock-runtime)"
+        }
+      ]
+    },
     {
       "id": "cfc0dba2604586d2",
       "date": "2026-11-25",

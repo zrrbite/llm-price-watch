@@ -2,7 +2,7 @@
   "source": "anthropic",
   "title": "Anthropic API pricing",
   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-  "fetched": "2026-11-30T18:23:33Z",
+  "fetched": "2026-12-01T06:37:07Z",
   "floor": 10,
   "rows": [
     {
@@ -230,6 +230,7 @@
     {
       "key": "Claude Sonnet 4.5",
       "values": {
+        "status": "retired, except on Amazon Bedrock (bedrock-runtime)",
         "input": 3.0,
         "cache_write_5m": 3.75,
         "cache_write_1h": 6.0,

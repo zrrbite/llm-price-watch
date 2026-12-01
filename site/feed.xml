@@ -5,7 +5,14 @@
   <link href="https://zrrbite.github.io/llm-price-watch/"/>
   <link rel="self" href="https://zrrbite.github.io/llm-price-watch/feed.xml"/>
   <id>tag:zrrbite.github.io,2026:llm-price-watch</id>
-  <updated>2026-11-30T18:23:33Z</updated>
+  <updated>2026-12-01T06:37:08Z</updated>
+  <entry>
+    <title>2026-12-01: 1 pricing change</title>
+    <link href="https://zrrbite.github.io/llm-price-watch/"/>
+    <id>tag:zrrbite.github.io,2026:llm-price-watch/2026-12-01</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Claude Sonnet 4.5&lt;/strong&gt; — status &lt;code&gt;—&lt;/code&gt; → &lt;code&gt;retired, except on Amazon Bedrock (bedrock-runtime)&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-11-25: 1 pricing change</title>
     <link href="https://zrrbite.github.io/llm-price-watch/"/>
@@ -418,12 +425,5 @@
     <id>tag:zrrbite.github.io,2026:llm-price-watch/2026-05-06</id>
     <updated>2026-05-06T00:00:00Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;Claude Sonnet 4 removed&lt;/li&gt;&lt;li&gt;Claude Sonnet 4 added&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-05-04: 1 pricing change</title>
-    <link href="https://zrrbite.github.io/llm-price-watch/"/>
-    <id>tag:zrrbite.github.io,2026:llm-price-watch/2026-05-04</id>
-    <updated>2026-05-04T00:00:00Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;GPT-5.5 added&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
