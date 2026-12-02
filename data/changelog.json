@@ -1,7 +1,38 @@
 {
   "schema": 1,
-  "count": 294,
+  "count": 297,
   "entries": [
+    {
+      "id": "be790c9b44ef72e3",
+      "date": "2026-12-02",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Claude Opus 4.8 (fast mode) (preview)",
+      "summary": "Claude Opus 4.8 (fast mode) (preview) removed"
+    },
+    {
+      "id": "8feda33494c2d202",
+      "date": "2026-12-02",
+      "source": "anthropic",
+      "class": "detail_changed",
+      "key": "Claude Sonnet 4",
+      "summary": "Claude Sonnet 4: status retired, except on Claude Models on Google Cloud (Google managed) and Bedrock → retired, except on Claude Models on Google Cloud (Google managed)",
+      "fields": [
+        {
+          "field": "status",
+          "old": "retired, except on Claude Models on Google Cloud (Google managed) and Bedrock",
+          "new": "retired, except on Claude Models on Google Cloud (Google managed)"
+        }
+      ]
+    },
+    {
+      "id": "5b411864cdc9c950",
+      "date": "2026-12-02",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Claude Opus 4.8 (fast mode) (preview)",
+      "summary": "Claude Opus 4.8 (fast mode) (preview) added"
+    },
     {
       "id": "f0319f010a10dbc2",
       "date": "2026-12-01",

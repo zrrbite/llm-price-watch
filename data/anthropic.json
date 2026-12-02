@@ -2,7 +2,7 @@
   "source": "anthropic",
   "title": "Anthropic API pricing",
   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-  "fetched": "2026-12-01T18:28:55Z",
+  "fetched": "2026-12-02T06:36:48Z",
   "floor": 10,
   "rows": [
     {
@@ -217,7 +217,7 @@
     {
       "key": "Claude Sonnet 4",
       "values": {
-        "status": "retired, except on Claude Models on Google Cloud (Google managed) and Bedrock",
+        "status": "retired, except on Claude Models on Google Cloud (Google managed)",
         "input": 3.0,
         "cache_write_5m": 3.75,
         "cache_write_1h": 6.0,

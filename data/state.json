@@ -1,11 +1,11 @@
 {
-  "last_checked": "2026-12-01T18:28:56Z",
+  "last_checked": "2026-12-02T06:36:49Z",
   "problems": [],
   "sources": {
     "anthropic": 22,
-    "copilot-pricing": 48,
+    "copilot-pricing": 47,
     "copilot-multipliers": 7,
-    "copilot-deprecations": 44
+    "copilot-deprecations": 45
   },
-  "changelog_entries": 294
+  "changelog_entries": 297
 }

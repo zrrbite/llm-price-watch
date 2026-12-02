@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T18:28:56Z",
+  "generated": "2026-12-02T06:36:49Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
@@ -409,7 +409,7 @@
       "output": 15.0,
       "blended": 6.0,
       "available": false,
-      "status": "retired, except on Claude Models on Google Cloud (Google managed) and Bedrock",
+      "status": "retired, except on Claude Models on Google Cloud (Google managed)",
       "on_offer": false,
       "offer_ends": null,
       "offer_days_left": null,
@@ -526,7 +526,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 18,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -568,7 +568,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 19,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -610,7 +610,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 16,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -750,7 +750,7 @@
       "retires": "2026-11-16",
       "replacement": "Latest Claude Opus model",
       "rank_in_tier": 14,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -776,48 +776,6 @@
       ]
     },
     {
-      "name": "Claude Opus 4.8 (fast mode) (preview)",
-      "base_name": "Claude Opus 4.8",
-      "vendor": "Copilot",
-      "tier": "Powerful",
-      "input": 10.0,
-      "output": 50.0,
-      "blended": 20.0,
-      "available": true,
-      "status": "GA",
-      "on_offer": false,
-      "offer_ends": null,
-      "offer_days_left": null,
-      "offer_text": null,
-      "retires": "2026-11-16",
-      "replacement": "Latest Claude Opus model",
-      "rank_in_tier": 20,
-      "tier_size": 23,
-      "cheaper_alternatives": [
-        {
-          "name": "MAI Code 2",
-          "blended": 1.0,
-          "saves_percent": 95.0,
-          "on_offer": true,
-          "offer_lapsed": false
-        },
-        {
-          "name": "GPT-6 Sol (≤ 272K)",
-          "blended": 4.0,
-          "saves_percent": 80.0,
-          "on_offer": false,
-          "offer_lapsed": false
-        },
-        {
-          "name": "GPT-6.1 Sol (≤ 272K)",
-          "blended": 4.0,
-          "saves_percent": 80.0,
-          "on_offer": false,
-          "offer_lapsed": false
-        }
-      ]
-    },
-    {
       "name": "Claude Opus 5.5",
       "base_name": "Claude Opus 5.5",
       "vendor": "Copilot",
@@ -834,7 +792,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 12,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1044,7 +1002,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 7,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1212,7 +1170,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 15,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1254,7 +1212,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 13,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1295,8 +1253,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 23,
-      "tier_size": 23,
+      "rank_in_tier": 22,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1337,8 +1295,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 21,
-      "tier_size": 23,
+      "rank_in_tier": 20,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1443,7 +1401,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 9,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1485,7 +1443,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 2,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1513,7 +1471,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 10,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1555,7 +1513,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 3,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1652,8 +1610,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 22,
-      "tier_size": 23,
+      "rank_in_tier": 21,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1695,7 +1653,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 17,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1737,7 +1695,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 11,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1779,7 +1737,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 4,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1802,7 +1760,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2026-12-31",
-      "offer_days_left": 30,
+      "offer_days_left": 29,
       "offer_text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
       "retires": null,
       "replacement": null,
@@ -1822,12 +1780,12 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2026-12-01",
-      "offer_days_left": 0,
-      "offer_text": "Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.",
+      "offer_days_left": -1,
+      "offer_text": "LAPSED — this promotion ended 2026-12-01 but the published price has not reverted yet. Expect it to. Original terms: Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.",
       "retires": null,
       "replacement": null,
       "rank_in_tier": 5,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1850,12 +1808,12 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2026-12-01",
-      "offer_days_left": 0,
-      "offer_text": "Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.",
+      "offer_days_left": -1,
+      "offer_text": "LAPSED — this promotion ended 2026-12-01 but the published price has not reverted yet. Expect it to. Original terms: Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.",
       "retires": null,
       "replacement": null,
       "rank_in_tier": 6,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -2219,7 +2177,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 8,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -2256,7 +2214,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 167,
+      "offer_days_left": 166,
       "offer_text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2265,7 +2223,7 @@
         "percent_below": 72.9
       },
       "rank_in_tier": 1,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": []
     },
     {
@@ -2280,7 +2238,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 167,
+      "offer_days_left": 166,
       "offer_text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2334,25 +2292,25 @@
   "offers": [
     {
       "vendor": "Copilot",
-      "kind": "promotion",
+      "kind": "lapsed promotion",
       "models": [
         "Gemini 4 Argon"
       ],
-      "lapsed": false,
+      "lapsed": true,
       "expires": "2026-12-01",
-      "days_left": 0,
-      "text": "Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026."
+      "days_left": -1,
+      "text": "LAPSED — this promotion ended 2026-12-01 but the published price has not reverted yet. Expect it to. Original terms: Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026."
     },
     {
       "vendor": "Copilot",
-      "kind": "promotion",
+      "kind": "lapsed promotion",
       "models": [
         "Gemini 4 Carbon"
       ],
-      "lapsed": false,
+      "lapsed": true,
       "expires": "2026-12-01",
-      "days_left": 0,
-      "text": "Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens."
+      "days_left": -1,
+      "text": "LAPSED — this promotion ended 2026-12-01 but the published price has not reverted yet. Expect it to. Original terms: Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens."
     },
     {
       "vendor": "Copilot",
@@ -2362,7 +2320,7 @@
       ],
       "lapsed": false,
       "expires": "2026-12-31",
-      "days_left": 30,
+      "days_left": 29,
       "text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026."
     },
     {
@@ -2373,7 +2331,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 167,
+      "days_left": 166,
       "text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens."
     },
     {
@@ -2384,7 +2342,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 167,
+      "days_left": 166,
       "text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
     },
     {

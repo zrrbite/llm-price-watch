@@ -2,7 +2,7 @@
   "source": "copilot-pricing",
   "title": "GitHub Copilot — usage-based token pricing",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/models-and-pricing.yml",
-  "fetched": "2026-12-01T18:28:55Z",
+  "fetched": "2026-12-02T06:36:48Z",
   "floor": 15,
   "rows": [
     {
@@ -84,18 +84,6 @@
         "cached_input": 0.5,
         "output": 25.0,
         "cache_write": 6.25,
-        "provider": "anthropic",
-        "release_status": "GA",
-        "category": "Powerful"
-      }
-    },
-    {
-      "key": "Claude Opus 4.8 (fast mode) (preview)",
-      "values": {
-        "input": 10.0,
-        "cached_input": 1.0,
-        "output": 50.0,
-        "cache_write": 12.5,
         "provider": "anthropic",
         "release_status": "GA",
         "category": "Powerful"
