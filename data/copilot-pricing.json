@@ -2,7 +2,7 @@
   "source": "copilot-pricing",
   "title": "GitHub Copilot — usage-based token pricing",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/models-and-pricing.yml",
-  "fetched": "2026-12-02T18:30:07Z",
+  "fetched": "2026-12-03T06:37:43Z",
   "floor": 15,
   "rows": [
     {
@@ -404,25 +404,23 @@
     {
       "key": "Gemini 4 Argon",
       "values": {
-        "input": 2.0,
-        "cached_input": 0.1,
-        "output": 10.0,
+        "input": 4.0,
+        "cached_input": 0.2,
+        "output": 20.0,
         "provider": "google",
         "release_status": "GA",
-        "category": "Powerful",
-        "offer": "gemini-4-argon-promo"
+        "category": "Powerful"
       }
     },
     {
       "key": "Gemini 4 Carbon",
       "values": {
-        "input": 2.0,
-        "cached_input": 0.1,
-        "output": 10.0,
+        "input": 4.0,
+        "cached_input": 0.2,
+        "output": 20.0,
         "provider": "google",
         "release_status": "GA",
-        "category": "Powerful",
-        "offer": "gemini-4-carbon-promo"
+        "category": "Powerful"
       }
     },
     {
@@ -565,16 +563,6 @@
       "key": "gemini-flash-promo",
       "text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
       "expires": "2026-12-31"
-    },
-    {
-      "key": "gemini-4-argon-promo",
-      "text": "Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.",
-      "expires": "2026-12-01"
-    },
-    {
-      "key": "gemini-4-carbon-promo",
-      "text": "Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.",
-      "expires": "2026-12-01"
     },
     {
       "key": "mai-code-2-promo",
