@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T18:25:42Z",
+  "generated": "2026-12-12T06:29:32Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
@@ -1760,7 +1760,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2026-12-31",
-      "offer_days_left": 20,
+      "offer_days_left": 19,
       "offer_text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
       "retires": null,
       "replacement": null,
@@ -2242,7 +2242,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 157,
+      "offer_days_left": 156,
       "offer_text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2266,7 +2266,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 157,
+      "offer_days_left": 156,
       "offer_text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2326,7 +2326,7 @@
       ],
       "lapsed": false,
       "expires": "2026-12-31",
-      "days_left": 20,
+      "days_left": 19,
       "text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026."
     },
     {
@@ -2337,7 +2337,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 157,
+      "days_left": 156,
       "text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens."
     },
     {
@@ -2348,7 +2348,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 157,
+      "days_left": 156,
       "text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
     },
     {
