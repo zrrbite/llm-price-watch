@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T06:29:36Z",
+  "generated": "2026-12-13T18:23:43Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
