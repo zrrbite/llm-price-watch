@@ -2,7 +2,7 @@
   "source": "copilot-pricing",
   "title": "GitHub Copilot — usage-based token pricing",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/models-and-pricing.yml",
-  "fetched": "2026-12-14T06:41:46Z",
+  "fetched": "2026-12-14T18:23:57Z",
   "floor": 15,
   "rows": [
     {
@@ -384,6 +384,30 @@
         "cached_input": 0.1,
         "output": 10.0,
         "cache_write": 2.5,
+        "provider": "openai",
+        "release_status": "GA",
+        "category": "Powerful"
+      }
+    },
+    {
+      "key": "GPT-6.3 Astra (> 272K)",
+      "values": {
+        "input": 16.0,
+        "cached_input": 0.8,
+        "output": 60.0,
+        "cache_write": 20.0,
+        "provider": "openai",
+        "release_status": "GA",
+        "category": "Powerful"
+      }
+    },
+    {
+      "key": "GPT-6.3 Astra (≤ 272K)",
+      "values": {
+        "input": 8.0,
+        "cached_input": 0.4,
+        "output": 40.0,
+        "cache_write": 10.0,
         "provider": "openai",
         "release_status": "GA",
         "category": "Powerful"

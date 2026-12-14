@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T06:41:47Z",
+  "generated": "2026-12-14T18:23:57Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
@@ -525,8 +525,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 18,
-      "tier_size": 22,
+      "rank_in_tier": 19,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -567,8 +567,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 19,
-      "tier_size": 22,
+      "rank_in_tier": 20,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -610,7 +610,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 16,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -750,7 +750,7 @@
       "retires": "2026-11-16",
       "replacement": "Latest Claude Opus model",
       "rank_in_tier": 14,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -792,7 +792,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 10,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1002,7 +1002,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 5,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1170,7 +1170,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 15,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1212,7 +1212,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 11,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1253,8 +1253,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 22,
-      "tier_size": 22,
+      "rank_in_tier": 24,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1295,8 +1295,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 20,
-      "tier_size": 22,
+      "rank_in_tier": 21,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1401,7 +1401,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 7,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1443,7 +1443,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 2,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1471,7 +1471,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 8,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1513,7 +1513,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 3,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1610,8 +1610,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 21,
-      "tier_size": 22,
+      "rank_in_tier": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1653,7 +1653,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 17,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1695,7 +1695,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 9,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1737,13 +1737,97 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 4,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
           "blended": 1.0,
           "saves_percent": 75.0,
           "on_offer": true,
+          "offer_lapsed": false
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra (> 272K)",
+      "base_name": "GPT-6.3 Astra",
+      "vendor": "Copilot",
+      "tier": "Powerful",
+      "input": 16.0,
+      "output": 60.0,
+      "blended": 27.0,
+      "available": true,
+      "status": "GA",
+      "on_offer": false,
+      "offer_ends": null,
+      "offer_days_left": null,
+      "offer_text": null,
+      "retires": null,
+      "replacement": null,
+      "rank_in_tier": 23,
+      "tier_size": 24,
+      "cheaper_alternatives": [
+        {
+          "name": "MAI Code 2",
+          "blended": 1.0,
+          "saves_percent": 96.3,
+          "on_offer": true,
+          "offer_lapsed": false
+        },
+        {
+          "name": "GPT-6 Sol (≤ 272K)",
+          "blended": 4.0,
+          "saves_percent": 85.2,
+          "on_offer": false,
+          "offer_lapsed": false
+        },
+        {
+          "name": "GPT-6.1 Sol (≤ 272K)",
+          "blended": 4.0,
+          "saves_percent": 85.2,
+          "on_offer": false,
+          "offer_lapsed": false
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra (≤ 272K)",
+      "base_name": "GPT-6.3 Astra",
+      "vendor": "Copilot",
+      "tier": "Powerful",
+      "input": 8.0,
+      "output": 40.0,
+      "blended": 16.0,
+      "available": true,
+      "status": "GA",
+      "on_offer": false,
+      "offer_ends": null,
+      "offer_days_left": null,
+      "offer_text": null,
+      "retires": null,
+      "replacement": null,
+      "rank_in_tier": 18,
+      "tier_size": 24,
+      "cheaper_alternatives": [
+        {
+          "name": "MAI Code 2",
+          "blended": 1.0,
+          "saves_percent": 93.8,
+          "on_offer": true,
+          "offer_lapsed": false
+        },
+        {
+          "name": "GPT-6 Sol (≤ 272K)",
+          "blended": 4.0,
+          "saves_percent": 75.0,
+          "on_offer": false,
+          "offer_lapsed": false
+        },
+        {
+          "name": "GPT-6.1 Sol (≤ 272K)",
+          "blended": 4.0,
+          "saves_percent": 75.0,
+          "on_offer": false,
           "offer_lapsed": false
         }
       ]
@@ -1785,7 +1869,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 12,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1827,7 +1911,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 13,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -2205,7 +2289,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 6,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -2251,7 +2335,7 @@
         "percent_below": 72.9
       },
       "rank_in_tier": 1,
-      "tier_size": 22,
+      "tier_size": 24,
       "cheaper_alternatives": []
     },
     {

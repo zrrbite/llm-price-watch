@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "count": 303,
+  "count": 305,
   "entries": [
+    {
+      "id": "893e842322189762",
+      "date": "2026-12-14",
+      "source": "copilot-pricing",
+      "class": "model_added",
+      "key": "GPT-6.3 Astra (≤ 272K)",
+      "summary": "GPT-6.3 Astra (≤ 272K) added"
+    },
+    {
+      "id": "4e1ae9afc07577f9",
+      "date": "2026-12-14",
+      "source": "copilot-pricing",
+      "class": "model_added",
+      "key": "GPT-6.3 Astra (> 272K)",
+      "summary": "GPT-6.3 Astra (> 272K) added"
+    },
     {
       "id": "e8f1999ffd7dafc7",
       "date": "2026-12-03",
