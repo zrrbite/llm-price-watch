@@ -1,7 +1,104 @@
 {
   "schema": 1,
-  "count": 305,
+  "count": 317,
   "entries": [
+    {
+      "id": "fe93047f0a73f60a",
+      "date": "2026-12-16",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Gemini 3.8 Flash",
+      "summary": "Gemini 3.8 Flash added"
+    },
+    {
+      "id": "fcbf2d37880adfc5",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_added",
+      "key": "Kimi K3.1 Pro",
+      "summary": "Kimi K3.1 Pro added"
+    },
+    {
+      "id": "8804b2c98e4b51e8",
+      "date": "2026-12-16",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Grok 4.6",
+      "summary": "Grok 4.6 added"
+    },
+    {
+      "id": "874566252a943054",
+      "date": "2026-12-16",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Claude Haiku 4.5",
+      "summary": "Claude Haiku 4.5 added"
+    },
+    {
+      "id": "81328b08bc8b9f74",
+      "date": "2026-12-16",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Claude Fable 5",
+      "summary": "Claude Fable 5 added"
+    },
+    {
+      "id": "7f9386cb0c8d2037",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Grok 4.6 (≤ 200K)",
+      "summary": "Grok 4.6 (≤ 200K) removed"
+    },
+    {
+      "id": "692761946b273b04",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "advisory_removed",
+      "key": "gemini-flash-promo",
+      "summary": "note withdrawn: Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
+      "previous_text": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026."
+    },
+    {
+      "id": "5d92dc7c69752764",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Gemini 4 Argon",
+      "summary": "Gemini 4 Argon removed"
+    },
+    {
+      "id": "579a83ebd9bc51cd",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Grok 4.6 (> 200K)",
+      "summary": "Grok 4.6 (> 200K) removed"
+    },
+    {
+      "id": "37896b2f0f47b809",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Gemini 3.8 Flash",
+      "summary": "Gemini 3.8 Flash removed"
+    },
+    {
+      "id": "1e4aa61ecc12b0e8",
+      "date": "2026-12-16",
+      "source": "copilot-pricing",
+      "class": "model_removed",
+      "key": "Claude Fable 5",
+      "summary": "Claude Fable 5 removed"
+    },
+    {
+      "id": "0516bdedd0fc1705",
+      "date": "2026-12-16",
+      "source": "copilot-deprecations",
+      "class": "model_added",
+      "key": "Gemini 4 Argon",
+      "summary": "Gemini 4 Argon added"
+    },
     {
       "id": "893e842322189762",
       "date": "2026-12-14",

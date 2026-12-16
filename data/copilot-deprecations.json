@@ -2,9 +2,23 @@
   "source": "copilot-deprecations",
   "title": "GitHub Copilot — model retirements",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/model-deprecation-history.yml",
-  "fetched": "2026-12-15T18:25:53Z",
+  "fetched": "2026-12-16T06:24:07Z",
   "floor": 3,
   "rows": [
+    {
+      "key": "Claude Fable 5",
+      "values": {
+        "retirement_date": "2026-12-14",
+        "suggested_alternative": "Latest Claude Fable model"
+      }
+    },
+    {
+      "key": "Claude Haiku 4.5",
+      "values": {
+        "retirement_date": "2026-12-14",
+        "suggested_alternative": "Latest Claude Haiku model"
+      }
+    },
     {
       "key": "Claude Opus 4",
       "values": {
@@ -262,6 +276,27 @@
       "values": {
         "retirement_date": "2026-10-19",
         "suggested_alternative": "Latest Gemini Flash model"
+      }
+    },
+    {
+      "key": "Gemini 3.8 Flash",
+      "values": {
+        "retirement_date": "2026-12-14",
+        "suggested_alternative": "Gemini 4 Hydrogen"
+      }
+    },
+    {
+      "key": "Gemini 4 Argon",
+      "values": {
+        "retirement_date": "2026-12-14",
+        "suggested_alternative": "Gemini 4 Carbon"
+      }
+    },
+    {
+      "key": "Grok 4.6",
+      "values": {
+        "retirement_date": "2026-12-14",
+        "suggested_alternative": "Latest Grok model"
       }
     },
     {

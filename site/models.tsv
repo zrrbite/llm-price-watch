@@ -1,4 +1,4 @@
-# llm-price-watch  generated=2026-12-15T18:25:53Z  USD per million tokens
+# llm-price-watch  generated=2026-12-16T06:24:07Z  USD per million tokens
 # blended=0.75*input + 0.25*output  class=vendor's own capability tier
 # offer: none | promo | LAPSED (past its end date, price not yet reverted)
 model	vendor	class	in	out	blended	offer	ends	retires
@@ -17,10 +17,9 @@ Claude Opus 5.5	Anthropic	Powerful	4	20	8	none	-	-
 Claude Sonnet 4.6	Anthropic	Versatile	3	15	6	none	-	-
 Claude Sonnet 5	Anthropic	Versatile	2	10	4	none	-	-
 Claude Sonnet 5.5	Anthropic	Versatile	2	10	4	none	-	-
-Claude Fable 5	Copilot	Powerful	10	50	20	none	-	-
 Claude Fable 5.1	Copilot	Powerful	10	50	20	none	-	-
 Claude Fable 5.2	Copilot	Powerful	8	40	16	none	-	-
-Claude Haiku 4.5	Copilot	Versatile	1	5	2	none	-	-
+Claude Haiku 4.5	Copilot	Versatile	1	5	2	none	-	2026-12-14
 Claude Haiku 5.5 (> 100K)	Copilot	Lightweight	0.5	2.5	1	none	-	-
 Claude Haiku 5.5 (≤ 100K)	Copilot	Lightweight	0.1	0.5	0.2	none	-	-
 Claude Opus 4.8	Copilot	Powerful	5	25	10	none	-	2026-11-16
@@ -51,18 +50,15 @@ GPT-6.2 Sol (> 272K)	Copilot	Powerful	4	15	6.75	none	-	-
 GPT-6.2 Sol (≤ 272K)	Copilot	Powerful	2	10	4	none	-	-
 GPT-6.3 Astra (> 272K)	Copilot	Powerful	16	60	27	none	-	-
 GPT-6.3 Astra (≤ 272K)	Copilot	Powerful	8	40	16	none	-	-
-Gemini 3.8 Flash	Copilot	Versatile	0.75	3.75	1.5	promo	2026-12-31	-
-Gemini 4 Argon	Copilot	Powerful	4	20	8	none	-	-
 Gemini 4 Carbon	Copilot	Powerful	4	20	8	none	-	-
 Gemini 4 Hydrogen	Copilot	Versatile	1.5	7.5	3	none	-	-
 Gemini 4 Neon	Copilot	Versatile	3	15	6	none	-	-
 Grok 4.5 (> 200K)	Copilot	Versatile	4	12	6	none	-	-
 Grok 4.5 (≤ 200K)	Copilot	Versatile	2	6	3	none	-	-
-Grok 4.6 (> 200K)	Copilot	Versatile	4	12	6	none	-	-
-Grok 4.6 (≤ 200K)	Copilot	Versatile	2	6	3	none	-	-
 Grok 4.7 (> 200K)	Copilot	Versatile	4	12	6	none	-	-
 Grok 4.7 (≤ 200K)	Copilot	Versatile	2	6	3	none	-	-
 Kimi K3	Copilot	Powerful	3	15	6	none	-	-
+Kimi K3.1 Pro	Copilot	Powerful	2	10	4	none	-	-
 MAI Code 2	Copilot	Powerful	0.5	2.5	1	promo	2027-05-17	-
 MAI Code 2 Flash	Copilot	Lightweight	0.05	0.25	0.1	promo	2027-05-17	-
 MAI-Code-1.1-Flash	Copilot	Lightweight	0.2	1.2	0.45	none	-	-

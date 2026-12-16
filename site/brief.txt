@@ -1,18 +1,17 @@
-llm-price-watch brief, 2026-12-15T18:25:53Z. USD per million tokens.
+llm-price-watch brief, 2026-12-16T06:24:07Z. USD per million tokens.
 
 CHEAPEST PER CLASS (blended = 0.75*in + 0.25*out):
   Anthropic/Lightweight: Claude Haiku 5.5 (for prompts up to 100,000 tokens) 0.2
   Copilot/Lightweight: MAI Code 2 Flash 0.1
   Anthropic/Versatile: Claude Sonnet 5.5 4
-  Copilot/Versatile: Gemini 3.8 Flash 1.5
+  Copilot/Versatile: GPT-6.1 Terra (≤ 272K) 2
   Anthropic/Powerful: Claude Opus 5.5 8
   Copilot/Powerful: MAI Code 2 1
   Anthropic/Frontier: Claude Fable 5.2 16
 
 ON OFFER:
-  Gemini 3.8 Flash (16d left)
-  MAI Code 2 (153d left)
-  MAI Code 2 Flash (153d left)
+  MAI Code 2 (152d left)
+  MAI Code 2 Flash (152d left)
   GPT-5.6 Luna (no end date)
 
 Full table: models.tsv   Everything: advice.json
