@@ -2,7 +2,7 @@
   "source": "copilot-pricing",
   "title": "GitHub Copilot — usage-based token pricing",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/models-and-pricing.yml",
-  "fetched": "2026-12-18T18:20:29Z",
+  "fetched": "2026-12-19T06:22:04Z",
   "floor": 15,
   "rows": [
     {
@@ -435,6 +435,17 @@
       }
     },
     {
+      "key": "Gemini Helium",
+      "values": {
+        "input": 1.5,
+        "cached_input": 0.075,
+        "output": 7.5,
+        "provider": "google",
+        "release_status": "GA",
+        "category": "Versatile"
+      }
+    },
+    {
       "key": "Grok 4.5 (> 200K)",
       "values": {
         "input": 4.0,
@@ -479,17 +490,6 @@
       }
     },
     {
-      "key": "Kimi K3",
-      "values": {
-        "input": 3.0,
-        "cached_input": 0.3,
-        "output": 15.0,
-        "provider": "moonshot_ai",
-        "release_status": "GA",
-        "category": "Powerful"
-      }
-    },
-    {
       "key": "Kimi K3.1 Pro",
       "values": {
         "input": 2.0,
@@ -522,17 +522,6 @@
         "release_status": "GA",
         "category": "Lightweight",
         "offer": "mai-code-2-flash-promo"
-      }
-    },
-    {
-      "key": "MAI-Code-1.1-Flash",
-      "values": {
-        "input": 0.2,
-        "cached_input": 0.02,
-        "output": 1.2,
-        "provider": "microsoft",
-        "release_status": "GA",
-        "category": "Lightweight"
       }
     }
   ],

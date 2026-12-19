@@ -2,7 +2,7 @@
   "source": "copilot-multipliers",
   "title": "GitHub Copilot — legacy premium-request multipliers",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/annual-subscriber-model-multipliers.yml",
-  "fetched": "2026-12-18T18:20:30Z",
+  "fetched": "2026-12-19T06:22:04Z",
   "floor": 10,
   "rows": [
     {
@@ -39,12 +39,6 @@
       "key": "MAI Code 2 Flash",
       "values": {
         "multiplier": 0.33
-      }
-    },
-    {
-      "key": "MAI-Code-1.1-Flash",
-      "values": {
-        "multiplier": 0.25
       }
     }
   ],

@@ -2,7 +2,7 @@
   "source": "copilot-deprecations",
   "title": "GitHub Copilot — model retirements",
   "url": "https://github.com/github/docs/blob/main/data/tables/copilot/model-deprecation-history.yml",
-  "fetched": "2026-12-18T18:20:30Z",
+  "fetched": "2026-12-19T06:22:04Z",
   "floor": 3,
   "rows": [
     {
@@ -314,10 +314,24 @@
       }
     },
     {
+      "key": "Kimi K3",
+      "values": {
+        "retirement_date": "2026-12-18",
+        "suggested_alternative": "Latest Kimi model"
+      }
+    },
+    {
       "key": "MAI-Code-1-Flash",
       "values": {
         "retirement_date": "2026-09-10",
         "suggested_alternative": "Latest MAI-Code model"
+      }
+    },
+    {
+      "key": "MAI-Code-1.1-Flash",
+      "values": {
+        "retirement_date": "2026-12-18",
+        "suggested_alternative": "Latest MAI Code Flash model"
       }
     },
     {

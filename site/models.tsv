@@ -1,4 +1,4 @@
-# llm-price-watch  generated=2026-12-18T18:20:30Z  USD per million tokens
+# llm-price-watch  generated=2026-12-19T06:22:04Z  USD per million tokens
 # blended=0.75*input + 0.25*output  class=vendor's own capability tier
 # offer: none | promo | LAPSED (past its end date, price not yet reverted)
 model	vendor	class	in	out	blended	offer	ends	retires
@@ -53,12 +53,11 @@ GPT-6.3 Astra (≤ 272K)	Copilot	Powerful	8	40	16	none	-	-
 Gemini 4 Carbon	Copilot	Powerful	4	20	8	none	-	-
 Gemini 4 Hydrogen	Copilot	Versatile	1.5	7.5	3	none	-	-
 Gemini 4 Neon	Copilot	Versatile	3	15	6	none	-	-
+Gemini Helium	Copilot	Versatile	1.5	7.5	3	none	-	-
 Grok 4.5 (> 200K)	Copilot	Versatile	4	12	6	none	-	-
 Grok 4.5 (≤ 200K)	Copilot	Versatile	2	6	3	none	-	-
 Grok 4.7 (> 200K)	Copilot	Versatile	4	12	6	none	-	-
 Grok 4.7 (≤ 200K)	Copilot	Versatile	2	6	3	none	-	-
-Kimi K3	Copilot	Powerful	3	15	6	none	-	-
 Kimi K3.1 Pro	Copilot	Powerful	2	10	4	none	-	-
 MAI Code 2	Copilot	Powerful	0.5	2.5	1	promo	2027-05-17	-
 MAI Code 2 Flash	Copilot	Lightweight	0.05	0.25	0.1	promo	2027-05-17	-
-MAI-Code-1.1-Flash	Copilot	Lightweight	0.2	1.2	0.45	none	-	-

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:20:30Z",
+  "generated": "2026-12-19T06:22:04Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
@@ -525,8 +525,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 19,
-      "tier_size": 23,
+      "rank_in_tier": 18,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -567,8 +567,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 16,
-      "tier_size": 23,
+      "rank_in_tier": 15,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -610,7 +610,7 @@
       "retires": "2026-12-14",
       "replacement": "Latest Claude Haiku model",
       "rank_in_tier": 1,
-      "tier_size": 13,
+      "tier_size": 14,
       "cheaper_alternatives": []
     },
     {
@@ -629,8 +629,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 9,
-      "tier_size": 9,
+      "rank_in_tier": 8,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -672,7 +672,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 2,
-      "tier_size": 9,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -699,8 +699,8 @@
       "offer_text": null,
       "retires": "2026-11-16",
       "replacement": "Latest Claude Opus model",
-      "rank_in_tier": 14,
-      "tier_size": 23,
+      "rank_in_tier": 13,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -741,8 +741,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 11,
-      "tier_size": 23,
+      "rank_in_tier": 10,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -783,8 +783,8 @@
       "offer_text": null,
       "retires": "2026-05-01",
       "replacement": "Latest Claude Sonnet model",
-      "rank_in_tier": 9,
-      "tier_size": 13,
+      "rank_in_tier": 10,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -825,8 +825,8 @@
       "offer_text": null,
       "retires": "2026-09-01",
       "replacement": "Latest Claude Sonnet model",
-      "rank_in_tier": 10,
-      "tier_size": 13,
+      "rank_in_tier": 11,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -867,8 +867,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 7,
-      "tier_size": 13,
+      "rank_in_tier": 8,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -909,8 +909,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 8,
-      "tier_size": 13,
+      "rank_in_tier": 9,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -952,7 +952,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 6,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -993,8 +993,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 7,
-      "tier_size": 9,
+      "rank_in_tier": 6,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -1035,8 +1035,8 @@
       "offer_text": "input fell 80% from $1 to $0.2 on 2026-07-30, and is still there.",
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 8,
-      "tier_size": 9,
+      "rank_in_tier": 7,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -1078,7 +1078,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 5,
-      "tier_size": 9,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -1119,8 +1119,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 15,
-      "tier_size": 23,
+      "rank_in_tier": 14,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1161,8 +1161,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 12,
-      "tier_size": 23,
+      "rank_in_tier": 11,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1203,8 +1203,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 23,
-      "tier_size": 23,
+      "rank_in_tier": 22,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1245,8 +1245,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 20,
-      "tier_size": 23,
+      "rank_in_tier": 19,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1288,7 +1288,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 4,
-      "tier_size": 9,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -1323,7 +1323,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 3,
-      "tier_size": 9,
+      "tier_size": 8,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2 Flash",
@@ -1350,8 +1350,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 8,
-      "tier_size": 23,
+      "rank_in_tier": 7,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1393,7 +1393,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 2,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1420,8 +1420,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 9,
-      "tier_size": 23,
+      "rank_in_tier": 8,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1463,7 +1463,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 3,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1490,8 +1490,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 6,
-      "tier_size": 13,
+      "rank_in_tier": 7,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -1508,7 +1508,7 @@
           "offer_lapsed": false
         },
         {
-          "name": "Grok 4.5 (≤ 200K)",
+          "name": "Gemini Helium",
           "blended": 3.0,
           "saves_percent": 11.1,
           "on_offer": false,
@@ -1533,7 +1533,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 2,
-      "tier_size": 13,
+      "tier_size": 14,
       "cheaper_alternatives": []
     },
     {
@@ -1552,8 +1552,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 21,
-      "tier_size": 23,
+      "rank_in_tier": 20,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1594,8 +1594,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 17,
-      "tier_size": 23,
+      "rank_in_tier": 16,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1636,8 +1636,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 10,
-      "tier_size": 23,
+      "rank_in_tier": 9,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1679,7 +1679,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 4,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1706,8 +1706,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 22,
-      "tier_size": 23,
+      "rank_in_tier": 21,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1748,8 +1748,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 18,
-      "tier_size": 23,
+      "rank_in_tier": 17,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1790,8 +1790,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 13,
-      "tier_size": 23,
+      "rank_in_tier": 12,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -1833,7 +1833,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 3,
-      "tier_size": 13,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -1867,8 +1867,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 11,
-      "tier_size": 13,
+      "rank_in_tier": 12,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -1894,6 +1894,41 @@
       ]
     },
     {
+      "name": "Gemini Helium",
+      "base_name": "Gemini Helium",
+      "vendor": "Copilot",
+      "tier": "Versatile",
+      "input": 1.5,
+      "output": 7.5,
+      "blended": 3.0,
+      "available": true,
+      "status": "GA",
+      "on_offer": false,
+      "offer_ends": null,
+      "offer_days_left": null,
+      "offer_text": null,
+      "retires": null,
+      "replacement": null,
+      "rank_in_tier": 4,
+      "tier_size": 14,
+      "cheaper_alternatives": [
+        {
+          "name": "Claude Haiku 4.5",
+          "blended": 2.0,
+          "saves_percent": 33.3,
+          "on_offer": false,
+          "offer_lapsed": false
+        },
+        {
+          "name": "GPT-6.1 Terra (≤ 272K)",
+          "blended": 2.0,
+          "saves_percent": 33.3,
+          "on_offer": false,
+          "offer_lapsed": false
+        }
+      ]
+    },
+    {
       "name": "Grok 4.5 (> 200K)",
       "base_name": "Grok 4.5",
       "vendor": "Copilot",
@@ -1909,8 +1944,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 12,
-      "tier_size": 13,
+      "rank_in_tier": 13,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -1951,8 +1986,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 4,
-      "tier_size": 13,
+      "rank_in_tier": 5,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -1986,8 +2021,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 13,
-      "tier_size": 13,
+      "rank_in_tier": 14,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -2028,8 +2063,8 @@
       "offer_text": null,
       "retires": null,
       "replacement": null,
-      "rank_in_tier": 5,
-      "tier_size": 13,
+      "rank_in_tier": 6,
+      "tier_size": 14,
       "cheaper_alternatives": [
         {
           "name": "Claude Haiku 4.5",
@@ -2041,48 +2076,6 @@
         {
           "name": "GPT-6.1 Terra (≤ 272K)",
           "blended": 2.0,
-          "saves_percent": 33.3,
-          "on_offer": false,
-          "offer_lapsed": false
-        }
-      ]
-    },
-    {
-      "name": "Kimi K3",
-      "base_name": "Kimi K3",
-      "vendor": "Copilot",
-      "tier": "Powerful",
-      "input": 3.0,
-      "output": 15.0,
-      "blended": 6.0,
-      "available": true,
-      "status": "GA",
-      "on_offer": false,
-      "offer_ends": null,
-      "offer_days_left": null,
-      "offer_text": null,
-      "retires": null,
-      "replacement": null,
-      "rank_in_tier": 7,
-      "tier_size": 23,
-      "cheaper_alternatives": [
-        {
-          "name": "MAI Code 2",
-          "blended": 1.0,
-          "saves_percent": 83.3,
-          "on_offer": true,
-          "offer_lapsed": false
-        },
-        {
-          "name": "GPT-6 Sol (≤ 272K)",
-          "blended": 4.0,
-          "saves_percent": 33.3,
-          "on_offer": false,
-          "offer_lapsed": false
-        },
-        {
-          "name": "GPT-6.1 Sol (≤ 272K)",
-          "blended": 4.0,
           "saves_percent": 33.3,
           "on_offer": false,
           "offer_lapsed": false
@@ -2106,7 +2099,7 @@
       "retires": null,
       "replacement": null,
       "rank_in_tier": 5,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": [
         {
           "name": "MAI Code 2",
@@ -2129,16 +2122,16 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 150,
+      "offer_days_left": 149,
       "offer_text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
       "retires": null,
       "replacement": null,
       "bargain": {
         "compared_tier": "Versatile",
-        "percent_below": 75.0
+        "percent_below": 72.9
       },
       "rank_in_tier": 1,
-      "tier_size": 23,
+      "tier_size": 22,
       "cheaper_alternatives": []
     },
     {
@@ -2153,55 +2146,13 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 150,
+      "offer_days_left": 149,
       "offer_text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens.",
       "retires": null,
       "replacement": null,
       "rank_in_tier": 1,
-      "tier_size": 9,
+      "tier_size": 8,
       "cheaper_alternatives": []
-    },
-    {
-      "name": "MAI-Code-1.1-Flash",
-      "base_name": "MAI-Code-1.1-Flash",
-      "vendor": "Copilot",
-      "tier": "Lightweight",
-      "input": 0.2,
-      "output": 1.2,
-      "blended": 0.45,
-      "available": true,
-      "status": "GA",
-      "on_offer": false,
-      "offer_ends": null,
-      "offer_days_left": null,
-      "offer_text": null,
-      "retires": null,
-      "replacement": null,
-      "rank_in_tier": 6,
-      "tier_size": 9,
-      "cheaper_alternatives": [
-        {
-          "name": "MAI Code 2 Flash",
-          "blended": 0.1,
-          "saves_percent": 77.8,
-          "on_offer": true,
-          "offer_lapsed": false
-        },
-        {
-          "name": "Claude Haiku 5.5 (≤ 100K)",
-          "blended": 0.2,
-          "saves_percent": 55.6,
-          "on_offer": false,
-          "offer_lapsed": false
-        },
-        {
-          "name": "GPT-6 Luna (≤ 272K)",
-          "blended": 0.2,
-          "saves_percent": 55.6,
-          "on_offer": false,
-          "offer_lapsed": false
-        }
-      ]
     }
   ],
   "offers": [
@@ -2213,7 +2164,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 150,
+      "days_left": 149,
       "text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens."
     },
     {
@@ -2224,7 +2175,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 150,
+      "days_left": 149,
       "text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
     },
     {
