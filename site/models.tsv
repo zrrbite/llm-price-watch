@@ -1,4 +1,4 @@
-# llm-price-watch  generated=2026-12-21T18:19:52Z  USD per million tokens
+# llm-price-watch  generated=2026-12-22T06:25:41Z  USD per million tokens
 # blended=0.75*input + 0.25*output  class=vendor's own capability tier
 # offer: none | promo | LAPSED (past its end date, price not yet reverted)
 model	vendor	class	in	out	blended	offer	ends	retires
@@ -14,9 +14,11 @@ Claude Opus 4.7	Anthropic	Powerful	5	25	10	none	-	-
 Claude Opus 4.8	Anthropic	Powerful	5	25	10	none	-	-
 Claude Opus 5	Anthropic	Powerful	5	25	10	none	-	-
 Claude Opus 5.5	Anthropic	Powerful	4	20	8	none	-	-
+Claude Opus 5.6	Anthropic	Powerful	4	20	8	none	-	-
 Claude Sonnet 4.6	Anthropic	Versatile	3	15	6	none	-	-
 Claude Sonnet 5	Anthropic	Versatile	2	10	4	none	-	-
 Claude Sonnet 5.5	Anthropic	Versatile	2	10	4	none	-	-
+Claude Sonnet 5.6	Anthropic	Versatile	2	10	4	none	-	-
 Claude Fable 5.1	Copilot	Powerful	10	50	20	none	-	-
 Claude Fable 5.2	Copilot	Powerful	8	40	16	none	-	-
 Claude Haiku 4.5	Copilot	Versatile	1	5	2	none	-	2026-12-14
@@ -24,10 +26,12 @@ Claude Haiku 5.5 (> 100K)	Copilot	Lightweight	0.5	2.5	1	none	-	-
 Claude Haiku 5.5 (≤ 100K)	Copilot	Lightweight	0.1	0.5	0.2	none	-	-
 Claude Opus 4.8	Copilot	Powerful	5	25	10	none	-	2026-11-16
 Claude Opus 5.5	Copilot	Powerful	4	20	8	none	-	-
+Claude Opus 5.6	Copilot	Powerful	4	20	8	none	-	-
 Claude Sonnet 4	Copilot	Versatile	3	15	6	none	-	2026-05-01
 Claude Sonnet 4.6	Copilot	Versatile	3	15	6	none	-	2026-09-01
 Claude Sonnet 5	Copilot	Versatile	2	10	4	none	-	-
 Claude Sonnet 5.5	Copilot	Versatile	2	10	4	none	-	-
+Claude Sonnet 5.6	Copilot	Versatile	2	10	4	none	-	-
 GPT-5.3-Codex	Copilot	Powerful	1.75	14	4.8125	none	-	-
 GPT-5.4 nano	Copilot	Lightweight	0.2	1.25	0.4625	none	-	-
 GPT-5.6 Luna (> 200K)	Copilot	Lightweight	0.4	1.8	0.75	none	-	-

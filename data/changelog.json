@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "count": 323,
+  "count": 327,
   "entries": [
+    {
+      "id": "c51cef5bda0f291e",
+      "date": "2026-12-22",
+      "source": "anthropic",
+      "class": "model_added",
+      "key": "Claude Opus 5.6",
+      "summary": "Claude Opus 5.6 added"
+    },
+    {
+      "id": "b79e6d0819c28c84",
+      "date": "2026-12-22",
+      "source": "copilot-pricing",
+      "class": "model_added",
+      "key": "Claude Sonnet 5.6",
+      "summary": "Claude Sonnet 5.6 added"
+    },
+    {
+      "id": "17c0f956508032e8",
+      "date": "2026-12-22",
+      "source": "copilot-pricing",
+      "class": "model_added",
+      "key": "Claude Opus 5.6",
+      "summary": "Claude Opus 5.6 added"
+    },
+    {
+      "id": "107c7d8c243abcff",
+      "date": "2026-12-22",
+      "source": "anthropic",
+      "class": "model_added",
+      "key": "Claude Sonnet 5.6",
+      "summary": "Claude Sonnet 5.6 added"
+    },
     {
       "id": "d5b7892e61b4ed55",
       "date": "2026-12-19",
