@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:20:11Z",
+  "generated": "2026-12-26T06:23:17Z",
   "site": "https://zrrbite.github.io/llm-price-watch/",
   "units": "USD per million tokens",
   "blended_formula": "0.75*input + 0.25*output",
@@ -2288,7 +2288,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 143,
+      "offer_days_left": 142,
       "offer_text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2312,7 +2312,7 @@
       "status": "GA",
       "on_offer": true,
       "offer_ends": "2027-05-17",
-      "offer_days_left": 143,
+      "offer_days_left": 142,
       "offer_text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens.",
       "retires": null,
       "replacement": null,
@@ -2330,7 +2330,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 143,
+      "days_left": 142,
       "text": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens."
     },
     {
@@ -2341,7 +2341,7 @@
       ],
       "lapsed": false,
       "expires": "2027-05-17",
-      "days_left": 143,
+      "days_left": 142,
       "text": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
     },
     {
