@@ -1,4 +1,4 @@
-llm-price-watch brief, 2026-12-28T18:20:41Z. USD per million tokens.
+llm-price-watch brief, 2026-12-29T06:25:47Z. USD per million tokens.
 
 CHEAPEST PER CLASS (blended = 0.75*in + 0.25*out):
   Anthropic/Lightweight: Claude Haiku 5.5 (for prompts up to 100,000 tokens) 0.2
@@ -10,8 +10,8 @@ CHEAPEST PER CLASS (blended = 0.75*in + 0.25*out):
   Anthropic/Frontier: Claude Fable 5.2 16
 
 ON OFFER:
-  MAI Code 2 (140d left)
-  MAI Code 2 Flash (140d left)
+  MAI Code 2 (139d left)
+  MAI Code 2 Flash (139d left)
   GPT-5.6 Luna (no end date)
 
 Full table: models.tsv   Everything: advice.json
